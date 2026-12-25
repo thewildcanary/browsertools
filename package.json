@@ -1,0 +1,21 @@
+{
+  "name": "browsertools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BrowserTools by Wild Canary, LLC \u2014 100% client-side PDF, image, CSV/JSON & calculator tools for Cloudflare Pages",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "preview": "npx wrangler pages dev site",
+    "build:apparel": "BASE_PATH=/digitals/browsertools SITE_URL=https://apparel.anoutsideronthehorizon.com OUT_DIR=site-apparel node scripts/build.mjs"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
